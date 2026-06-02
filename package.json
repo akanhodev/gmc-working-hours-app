@@ -1,0 +1,12 @@
+{
+  "name": "working-hours-app",
+  "version": "1.0.0",
+  "description": "An Express web app (static HTML) available only during working hours",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
